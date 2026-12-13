@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body {
+  max-width: 100%;
+  overflow-x: clip;
+  background-color: #F6FAF8;
+  color: #1E293B;
+}
+
+/* Custom Color Theme Utilities */
+.bg-primary { background-color: #3E8E7E; }
+.bg-primary-hover { background-color: #2F7265; }
+.text-primary { color: #3E8E7E; }
+.border-primary { border-color: #3E8E7E; }
+
+.bg-secondary-soft { background-color: rgba(183, 218, 186, 0.25); }
+.bg-secondary { background-color: #B7DABB; }
+.text-secondary-dark { color: #1F4E45; }
+.border-secondary { border-color: #B7DABB; }
+
+@keyframes laserScan {
+  0% { transform: translateY(0%); opacity: 0.8; }
+  50% { opacity: 1; }
+  100% { transform: translateY(350px); opacity: 0.8; }
+}
+
+.animate-laser {
+  animation: laserScan 3s ease-in-out infinite alternate;
+}
